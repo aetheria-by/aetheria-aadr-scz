@@ -15,9 +15,18 @@ La linea AADR sulla schizofrenia (SCZ) ha mantenuto chiusa l'ampia screening di 
 
 - Aggregato prespecificato Sst_2/Sst_3/Sst_22/Sst_25, in sette coorti snRNA-seq (469 donatori: 298 controlli e 171 casi): minore abbondanza relativa catturata in SCZ, OR 0,76 (IC95% 0,63–0,92; p=0,013). Escludendo le due coorti più piccole, la direzione è persistita: OR 0,77 (0,62–0,96; p=0,030).
 - L'esito primario Sst_25 isolato è risultato inconcludente in snRNA-seq: OR 0,82 (0,61–1,09; p=0,143). Nel campione Xenium separato (24 donatori): OR 0,46 (0,28–0,78; p=0,0057) — verifica di un'altra modalità all'interno dello stesso progetto di dati, non replicazione esterna indipendente.
+- Sensibilità leave-one-cohort-out (post-analisi, esplorativa, non prespecificata): rimuovendo una coorte alla volta, gli OR sono variati da 0,724 a 0,799, sempre nella stessa direzione. In sei delle sette esclusioni l'IC95% è rimasto al di sotto di 1; escludendo Frohlich, OR 0,799 (IC95% 0,635–1,005; p=0,0536). Non è una replicazione indipendente. Dettagli in [results/SST_leave_one_cohort_out_report.it.md](results/SST_leave_one_cohort_out_report.it.md).
 - Limiti: la proporzione di cellule catturate non equivale a un conteggio istologico; 63 di 469 donatori snRNA-seq (13,4%) non hanno avuto cellule Sst_25 catturate; il PMI non era disponibile per l'aggiustamento; la rianalisi usa gli stessi insiemi di donatori del preprint di settembre 2026, ancora senza revisione paritaria. La continuazione raccomandata è una validazione focale su donatori indipendenti, con PMI e misura ortogonale della composizione.
 
 Dettagli, limiti e provenienza nel rapporto di decisione: [DECISION_SST_focus_2026-12-06.it.md](DECISION_SST_focus_2026-12-06.it.md).
+
+## Contenuto principale
+
+| Materiale | Fonte modificabile | PDF |
+|---|---|---|
+| Rapporto di decisione | [DECISION_SST_focus_2026-12-06.it.md](DECISION_SST_focus_2026-12-06.it.md) | [PDF](DECISION_SST_focus_2026-12-06.it.pdf) |
+| Protocollo prespecificato v1.0 | [protocols/SCZ_SST_abundance_v1.0.it.md](protocols/SCZ_SST_abundance_v1.0.it.md) | [PDF](protocols/SCZ_SST_abundance_v1.0.it.pdf) |
+| Sensibilità leave-one-cohort-out | [results/SST_leave_one_cohort_out_report.it.md](results/SST_leave_one_cohort_out_report.it.md) | [PDF](results/SST_leave_one_cohort_out_report.it.pdf) |
 
 ## Provenienza
 
@@ -37,12 +46,16 @@ Dettagli, limiti e provenienza nel rapporto di decisione: [DECISION_SST_focus_20
 ├── code/
 │   ├── analyze_SST_abundance.py       analisi principale
 │   ├── sensitivity_SST_exclude_smallcohorts.py
+│   ├── sensitivity_SST_leave_one_cohort_out.py
 │   └── make_SST_forest_plot.py        grafico
 ├── results/
 │   ├── SST_abundance_analysis_summary.json
 │   ├── SST_snRNA_cohort_effects.csv
 │   ├── SST_Xenium_effects.csv
 │   ├── SST_large_cohorts_sensitivity.json
+│   ├── SST_leave_one_cohort_out.csv
+│   ├── SST_leave_one_cohort_out_report.md
+│   ├── SST_leave_one_cohort_out_summary.json
 │   └── SST_relative_abundance_forest.png
 └── data/
     └── README.md                      dove ottenere il parquet v2 (Zenodo)
@@ -61,3 +74,4 @@ Le fonti di terzi seguono le proprie licenze, con attribuzione obbligatoria: met
 - I percorsi assoluti dell'ambiente di lavoro (`/workspace/aadr_scz_2026-12-06/...`) sono stati resi relativi al repository.
 - Il manifesto SHA-256 (`MANIFEST_SHA256_2026-12-06.txt`) è stato pubblicato come ricevuto. Attenzione: l'hash che esso registra per `DECISION_SST_focus_2026-12-06.md` (`6640429b…`) non corrisponde al file ricevuto via e-mail (`7f1861b0…`) né alla versione pubblicata con le correzioni di collegamento sopra indicate (SHA-256 `a40a039100114bcbb3a89baf242e47a2926782789f835814d59b9e824be16b24`). Gli altri 10 file corrispondono esattamente al manifesto.
 - Non inclusi in questo repository: `results/SST_donor_level_counts.csv` (i conteggi per donatore non sono stati reinviati) e `NOTES_sources_and_results.md` (rapporto della screening di espressione bulk, citato nel rapporto di decisione, non inviato). Il parquet `data/cell_metadata_zenodo_22802546.parquet` (53,6 MB) è pubblico su Zenodo e non è stato copiato qui.
+- Sensibilità leave-one-cohort-out ricevuta via e-mail da Sofia il 06/12/2026 (12:01): rapporto, CSV, JSON e codice pubblicati in `results/` e `code/`. Gli altri 3 allegati (`analyze_SST_abundance.py`, `SST_snRNA_cohort_effects.csv`, `SST_abundance_analysis_summary.json`) sono identici byte per byte ai file già pubblicati e non sono stati reinviati. Il JSON della sensibilità è stato pubblicato come ricevuto, con il percorso assoluto dell'ambiente di lavoro (`/workspace/aadr_scz_2026-12-06/...`), come già avviene nel `SST_abundance_analysis_summary.json` pubblicato.

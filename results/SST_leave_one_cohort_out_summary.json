@@ -1,0 +1,145 @@
+{
+  "analysis_id": "AADR-SCZ-SST-2026-12-06-v1.0-LOO",
+  "status": "exploratory post-analysis check; not pre-specified; not independent replication",
+  "endpoint": "four: aggregate Sst_2 + Sst_3 + Sst_22 + Sst_25",
+  "unit": "donor-level cohort effect estimates; meta-analysis unit is cohort",
+  "method": "same REML and modified Hartung-Knapp implementation as analyze_SST_abundance.py",
+  "input_effects_file": "/workspace/aadr_scz_2026-12-06/results/SST_snRNA_cohort_effects.csv",
+  "input_effects_sha256": "bf50da4dd3e5afbb6bb9f8c247518880625d2e3ab9f4467d736463910ed9204c",
+  "primary_summary_sha256": "8641bbb261c6708a785b6474428dbf9abaa8095fdcec473388257ac51404e8ea",
+  "full_data_reproduction": {
+    "k": 7,
+    "OR_REML_mKH": 0.7622793580721384,
+    "CI95_low_OR": 0.629781973829805,
+    "CI95_high_OR": 0.9226523525424091,
+    "p_two_sided_mKH": 0.01316552192460551,
+    "matches_primary_summary_within_1e-10": true
+  },
+  "leave_one_cohort_out": [
+    {
+      "excluded_cohort": "Batiuk",
+      "k": 6,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.2669765005050234,
+      "SE_mKH": 0.07848088756581668,
+      "OR_REML_mKH": 0.7656910646072845,
+      "CI95_low_OR": 0.6258040071485483,
+      "CI95_high_OR": 0.9368473191643685,
+      "t_mKH": -3.40180276734419,
+      "df": 5,
+      "p_two_sided_mKH": 0.019213412178837846,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "Frohlich",
+      "k": 6,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.22452349404031816,
+      "SE_mKH": 0.0893314177841154,
+      "OR_REML_mKH": 0.798896807165639,
+      "CI95_low_OR": 0.6349828972302651,
+      "CI95_high_OR": 1.005123305341573,
+      "t_mKH": -2.513376588099357,
+      "df": 5,
+      "p_two_sided_mKH": 0.0536064188614151,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "HBCC",
+      "k": 6,
+      "tau2_REML": 0.0032318453815630057,
+      "logOR_REML_mKH": -0.3140477957164683,
+      "SE_mKH": 0.09878254962586831,
+      "OR_REML_mKH": 0.730484113313477,
+      "CI95_low_OR": 0.5666709813643367,
+      "CI95_high_OR": 0.9416523121029524,
+      "t_mKH": -3.1791829316605145,
+      "df": 5,
+      "p_two_sided_mKH": 0.024560699705918714,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "MSSM1",
+      "k": 6,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.2517121375425602,
+      "SE_mKH": 0.07939909599984064,
+      "OR_REML_mKH": 0.7774685098554818,
+      "CI95_low_OR": 0.6339317301554946,
+      "CI95_high_OR": 0.9535053304062228,
+      "t_mKH": -3.1702141488243822,
+      "df": 5,
+      "p_two_sided_mKH": 0.024808965710571573,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "MSSM2",
+      "k": 6,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.32235471714268565,
+      "SE_mKH": 0.08983214904959877,
+      "OR_REML_mKH": 0.7244411730454329,
+      "CI95_low_OR": 0.5750630409579821,
+      "CI95_high_OR": 0.91262170549018,
+      "t_mKH": -3.5884115047131386,
+      "df": 5,
+      "p_two_sided_mKH": 0.015734424093057003,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "McLean",
+      "k": 6,
+      "tau2_REML": 0.0008749856803381208,
+      "logOR_REML_mKH": -0.27066453005956814,
+      "SE_mKH": 0.08552928970797144,
+      "OR_REML_mKH": 0.7628723742329468,
+      "CI95_low_OR": 0.6123051138900147,
+      "CI95_high_OR": 0.95046447623227,
+      "t_mKH": -3.164582928067294,
+      "df": 5,
+      "p_two_sided_mKH": 0.02496628836749398,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    },
+    {
+      "excluded_cohort": "Multiome",
+      "k": 6,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.26731061393816347,
+      "SE_mKH": 0.07895947121225085,
+      "OR_REML_mKH": 0.7654352796699352,
+      "CI95_low_OR": 0.6248257948186632,
+      "CI95_high_OR": 0.9376872277391001,
+      "t_mKH": -3.3854154521831354,
+      "df": 5,
+      "p_two_sided_mKH": 0.01955857909169964,
+      "n_negative_cohorts": 6,
+      "n_positive_cohorts": 0
+    }
+  ],
+  "aggregate_sensitivity": {
+    "number_of_exclusions": 7,
+    "OR_range": [
+      0.7244411730454329,
+      0.798896807165639
+    ],
+    "all_logORs_negative": true,
+    "all_95pct_CIs_below_1": false,
+    "p_range": [
+      0.015734424093057003,
+      0.0536064188614151
+    ]
+  },
+  "interpretation": "This is an exploratory robustness check on the same seven source cohorts, not independent replication. The endpoint estimates relative abundance captured in the dataset, not histological cell counts.",
+  "limitations": [
+    "Only seven cohorts are available; leave-one-out results are imprecise and do not remove all cohort-level bias.",
+    "The cohort estimates inherit the original donor-level modeling, covariates, measurement and annotation limitations.",
+    "PMI was unavailable in the source v2 metadata and was not adjusted.",
+    "This checks sensitivity to omitting one cohort, not robustness to alternative models, endpoints, or independent samples."
+  ]
+}

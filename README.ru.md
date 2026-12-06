@@ -15,9 +15,18 @@
 
 - Предварительно заданный агрегат Sst_2/Sst_3/Sst_22/Sst_25 в семи когортах snRNA-seq (469 доноров: 298 контролей и 171 случай): более низкая относительная улавливаемая численность при SCZ, OR 0,76 (95% ДИ 0,63–0,92; p=0,013). При исключении двух наименьших когорт направление сохранилось: OR 0,77 (0,62–0,96; p=0,030).
 - Первичный исход — изолированный Sst_25 — был неубедительным в snRNA-seq: OR 0,82 (0,61–1,09; p=0,143). В отдельной выборке Xenium (24 донора): OR 0,46 (0,28–0,78; p=0,0057) — проверка другой модальности в рамках того же проекта данных, а не независимая внешняя репликация.
+- Чувствительность leave-one-cohort-out (пост-анализ, исследовательская, не предзаданная): при поочерёдном исключении когорт OR варьировали от 0,724 до 0,799, всегда в одном направлении. В шести из семи исключений 95% ДИ остался ниже 1; при исключении Frohlich — OR 0,799 (95% ДИ 0,635–1,005; p=0,0536). Не является независимой репликацией. Подробности — в [results/SST_leave_one_cohort_out_report.ru.md](results/SST_leave_one_cohort_out_report.ru.md).
 - Ограничения: доля улавливаемых клеток не эквивалентна гистологическому подсчёту; у 63 из 469 доноров snRNA-seq (13,4%) не было уловлено ни одной клетки Sst_25; PMI был недоступен для корректировки; повторный анализ использует те же наборы доноров, что и препринт сентября 2026 года, ещё не прошедший рецензирование. Рекомендуемое продолжение — фокальная валидация на независимых донорах, с PMI и ортогональной мерой состава.
 
 Подробности, ограничения и происхождение — в отчёте о решении: [DECISION_SST_focus_2026-12-06.md](DECISION_SST_focus_2026-12-06.md).
+
+## Основное содержание
+
+| Материал | Редактируемый источник | PDF |
+|---|---|---|
+| Отчёт о решении | [DECISION_SST_focus_2026-12-06.ru.md](DECISION_SST_focus_2026-12-06.ru.md) | [PDF](DECISION_SST_focus_2026-12-06.ru.pdf) |
+| Предварительно заданный протокол v1.0 | [protocols/SCZ_SST_abundance_v1.0.ru.md](protocols/SCZ_SST_abundance_v1.0.ru.md) | [PDF](protocols/SCZ_SST_abundance_v1.0.ru.pdf) |
+| Чувствительность leave-one-cohort-out | [results/SST_leave_one_cohort_out_report.ru.md](results/SST_leave_one_cohort_out_report.ru.md) | [PDF](results/SST_leave_one_cohort_out_report.ru.pdf) |
 
 ## Происхождение
 
@@ -37,12 +46,16 @@
 ├── code/
 │   ├── analyze_SST_abundance.py       основной анализ
 │   ├── sensitivity_SST_exclude_smallcohorts.py
+│   ├── sensitivity_SST_leave_one_cohort_out.py
 │   └── make_SST_forest_plot.py        график
 ├── results/
 │   ├── SST_abundance_analysis_summary.json
 │   ├── SST_snRNA_cohort_effects.csv
 │   ├── SST_Xenium_effects.csv
 │   ├── SST_large_cohorts_sensitivity.json
+│   ├── SST_leave_one_cohort_out.csv
+│   ├── SST_leave_one_cohort_out_report.md
+│   ├── SST_leave_one_cohort_out_summary.json
 │   └── SST_relative_abundance_forest.png
 └── data/
     └── README.md                      где получить parquet v2 (Zenodo)
@@ -61,3 +74,4 @@
 - Абсолютные пути рабочей среды (`/workspace/aadr_scz_2026-12-06/...`) были сделаны относительными к репозиторию.
 - Манифест SHA-256 (`MANIFEST_SHA256_2026-12-06.txt`) был опубликован в полученном виде. Внимание: записанный в нём хеш для `DECISION_SST_focus_2026-12-06.md` (`6640429b…`) не соответствует файлу, полученному по электронной почте (`7f1861b0…`), ни опубликованной версии с исправлениями ссылок выше (SHA-256 `a40a039100114bcbb3a89baf242e47a2926782789f835814d59b9e824be16b24`). Остальные 10 файлов точно соответствуют манифесту.
 - Не включены в этот репозиторий: `results/SST_donor_level_counts.csv` (подсчёты по донорам не были повторно отправлены) и `NOTES_sources_and_results.md` (отчёт о скрининге bulk-экспрессии, на который ссылается отчёт о решении, не был отправлен). Файл parquet `data/cell_metadata_zenodo_22802546.parquet` (53,6 МБ) является публичным на Zenodo и не был скопирован сюда.
+- Чувствительность leave-one-cohort-out получена по электронной почте от Софии 06/12/2026 (12:01): отчёт, CSV, JSON и код опубликованы в `results/` и `code/`. Остальные 3 вложения (`analyze_SST_abundance.py`, `SST_snRNA_cohort_effects.csv`, `SST_abundance_analysis_summary.json`) байт-в-байт совпадают с уже опубликованными файлами и повторно не отправлялись. JSON чувствительности опубликован как получен, с абсолютным путём рабочей среды (`/workspace/aadr_scz_2026-12-06/...`), как уже имеет место в опубликованном `SST_abundance_analysis_summary.json`.
