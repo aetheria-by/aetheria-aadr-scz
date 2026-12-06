@@ -1,8 +1,9 @@
 # AADR/SCZ — Validação focal de subtipos SST
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| README.md | README.ru.md | README.en.md | README.ca.md |
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > **Apenas pesquisa e estudo.** Este repositório contém materiais de estudo e pesquisa. Não é um resultado médico ou clínico. Não há alegação de causalidade, de perda celular, nem de contagem celular absoluta.
 

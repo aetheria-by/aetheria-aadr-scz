@@ -1,8 +1,9 @@
 # AADR/SCZ — Focal validation of SST subtypes
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| README.md | README.ru.md | README.en.md | README.ca.md |
+**Languages:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 > **Research and study only.** This repository contains study and research materials. It is not a medical or clinical result. There is no claim of causality, of cell loss, or of absolute cell count.
 
