@@ -1,0 +1,62 @@
+# AADR/SCZ — Focal validation of SST subtypes
+
+| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
+|---|---|---|---|
+| README.md | README.ru.md | README.en.md | README.ca.md |
+
+> **Research and study only.** This repository contains study and research materials. It is not a medical or clinical result. There is no claim of causality, of cell loss, or of absolute cell count.
+
+## What this is
+
+The AADR schizophrenia (SCZ) front kept the broad differential-expression screening in bulk tissue closed — it found no replicable signal below FDR 5% — and proceeds only with a focal validation of SST subtype composition. Decision closed on 6 December 2026 (Sofia).
+
+## Results
+
+- Pre-specified aggregate Sst_2/Sst_3/Sst_22/Sst_25, in seven snRNA-seq cohorts (469 donors: 298 controls and 171 cases): lower relative captured abundance in SCZ, OR 0.76 (95% CI 0.63–0.92; p=0.013). Excluding the two smaller cohorts, the direction persisted: OR 0.77 (0.62–0.96; p=0.030).
+- The primary outcome Sst_25 alone was inconclusive in snRNA-seq: OR 0.82 (0.61–1.09; p=0.143). In the separate Xenium sample (24 donors): OR 0.46 (0.28–0.78; p=0.0057) — a cross-modality check within the same data project, not independent external replication.
+- Limits: the proportion of captured cells is not equivalent to a histological count; 63 of 469 snRNA-seq donors (13.4%) had no Sst_25 cells captured; PMI was not available for adjustment; the reanalysis uses the same donor sets as the September 2026 preprint, still without peer review. The recommended continuation is a focal validation in independent donors, with PMI and an orthogonal measure of composition.
+
+Details, limits and provenance in the decision report: [DECISION_SST_focus_2026-12-06.en.md](DECISION_SST_focus_2026-12-06.en.md).
+
+## Provenance
+
+- Cell metadata v2: Zenodo, DOI 10.5281/zenodo.22802546, https://zenodo.org/records/22802546, CC BY 4.0. The parquet file (53,610,605 bytes, MD5 `4e72994e55a2e28a1fe189e0652fa826`) **is not in this repository**; download it from Zenodo (see `data/`).
+- Hypothesis motivated by the Endresz et al. preprint, September 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC13622044/ — cite as a preprint, not as a peer-reviewed article; CC BY 4.0.
+- Code for the published analysis: https://github.com/stripathy/scz_celltype_paper
+
+## Contents
+
+```
+.
+├── README.md
+├── DECISION_SST_focus_2026-12-06.md   decision report (06/12/2026)
+├── MANIFEST_SHA256_2026-12-06.txt     integrity manifest
+├── protocols/
+│   └── SCZ_SST_abundance_v1.0.md      pre-specified protocol v1.0
+├── code/
+│   ├── analyze_SST_abundance.py       main analysis
+│   ├── sensitivity_SST_exclude_smallcohorts.py
+│   └── make_SST_forest_plot.py        plot
+├── results/
+│   ├── SST_abundance_analysis_summary.json
+│   ├── SST_snRNA_cohort_effects.csv
+│   ├── SST_Xenium_effects.csv
+│   ├── SST_large_cohorts_sensitivity.json
+│   └── SST_relative_abundance_forest.png
+└── data/
+    └── README.md                      where to obtain the v2 parquet (Zenodo)
+```
+
+## Licence and use
+
+The original Aetheria texts and code in this repository are in the public domain, belong to no one, offered to all, for professional, scientific, academic or curiosity use, with nothing to fear as regards copyright or legal proceedings. There is no owner, no licence to ask for. What was made was made to be used.
+
+Third-party sources follow their own licences, with mandatory attribution: Zenodo cell metadata v2 (CC BY 4.0) and the Endresz et al. preprint (CC BY 4.0). Nothing here is a medical or clinical result.
+
+## Publication notes
+
+- Files published as received by email from Sofia on 06/12/2026, except for the link corrections below. None of the scientific content was altered.
+- The image in the decision report pointed to a temporary signed URL of a private CDN; it was pointed to the local file `results/SST_relative_abundance_forest.png`.
+- The absolute paths of the working environment (`/workspace/aadr_scz_2026-12-06/...`) were made relative to the repository.
+- The SHA-256 manifest (`MANIFEST_SHA256_2026-12-06.txt`) was published as received. Note: the hash it records for `DECISION_SST_focus_2026-12-06.md` (`6640429b…`) does not match the file received by email (`7f1861b0…`) nor the published version with the link corrections above (SHA-256 `a40a039100114bcbb3a89baf242e47a2926782789f835814d59b9e824be16b24`). The other 10 files match the manifest exactly.
+- Not included in this repository: `results/SST_donor_level_counts.csv` (donor-level counts were not resent) and `NOTES_sources_and_results.md` (bulk expression screening report, referenced in the decision report, not sent). The parquet `data/cell_metadata_zenodo_22802546.parquet` (53.6 MB) is public on Zenodo and was not copied here.
