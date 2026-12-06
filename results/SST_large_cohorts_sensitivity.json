@@ -1,0 +1,64 @@
+{
+  "status": "post-hoc sensitivity; excludes two smallest snRNA-seq cohorts",
+  "excluded_cohorts": [
+    "Batiuk",
+    "Multiome"
+  ],
+  "remaining_cohorts": [
+    "Frohlich",
+    "HBCC",
+    "MSSM1",
+    "MSSM2",
+    "McLean"
+  ],
+  "endpoints": {
+    "sst25": {
+      "k": 5,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.18582717976636853,
+      "SE_mKH": 0.12068574251791471,
+      "OR_REML_mKH": 0.8304170954581312,
+      "CI95_low_logOR": -0.520904518847394,
+      "CI95_high_logOR": 0.14925015931465696,
+      "CI95_low_OR": 0.593983036060866,
+      "CI95_high_OR": 1.160963378688909,
+      "t_mKH": -1.539760835782107,
+      "df": 4,
+      "p_two_sided_mKH": 0.1984583718005477,
+      "n_negative_cohorts": 4,
+      "n_positive_cohorts": 1,
+      "fixed_effect_logOR_sensitivity": -0.18582717976636853,
+      "fixed_effect_OR_sensitivity": 0.8304170954581312,
+      "Cochran_Q_fixed": 0.9456086965657033,
+      "I2_fixed": 0.0
+    },
+    "four": {
+      "k": 5,
+      "tau2_REML": 0.0,
+      "logOR_REML_mKH": -0.26268825081558955,
+      "SE_mKH": 0.07942379521953431,
+      "OR_REML_mKH": 0.7689815893306238,
+      "CI95_low_logOR": -0.4832040582890975,
+      "CI95_high_logOR": -0.04217244334208162,
+      "CI95_low_OR": 0.6168039465728357,
+      "CI95_high_OR": 0.9587044441188965,
+      "t_mKH": -3.3074250618406773,
+      "df": 4,
+      "p_two_sided_mKH": 0.029725981399814104,
+      "n_negative_cohorts": 5,
+      "n_positive_cohorts": 0,
+      "fixed_effect_logOR_sensitivity": -0.26268825081558955,
+      "fixed_effect_OR_sensitivity": 0.7689815893306238,
+      "Cochran_Q_fixed": 3.992014201073319,
+      "I2_fixed": 0.0
+    }
+  },
+  "xenium_sst25_OR_CI95": {
+    "OR": 0.4636966638678155,
+    "CI95_low_OR": 0.2764437878890137,
+    "CI95_high_OR": 0.7777877655491601,
+    "p_two_sided": 0.0056517412409512,
+    "n_SCZ": 12,
+    "n_control": 12
+  }
+}
